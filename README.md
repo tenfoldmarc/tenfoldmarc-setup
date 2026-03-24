@@ -4,12 +4,24 @@ The complete onboarding experience for Claude Code. 6 steps, ~15 minutes, and yo
 
 Built by [@tenfoldmarc](https://instagram.com/tenfoldmarc)
 
-## Quick Install
+## Install
 
-Run this in your terminal:
+**Easiest way:** Open Claude Code and say:
 
+> Install this skill for me: https://github.com/tenfoldmarc/tenfoldmarc-setup
+
+Claude will handle the rest.
+
+**Or do it yourself:**
+
+Mac/Linux:
 ```bash
-claude install-skill https://github.com/tenfoldmarc/tenfoldmarc-setup
+git clone https://github.com/tenfoldmarc/tenfoldmarc-setup.git ~/.claude/commands/tenfoldmarc-setup
+```
+
+Windows:
+```bash
+git clone https://github.com/tenfoldmarc/tenfoldmarc-setup.git %USERPROFILE%\.claude\commands\tenfoldmarc-setup
 ```
 
 Then type `/tenfoldmarc-setup` to start the full walkthrough.
